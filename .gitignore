@@ -1,0 +1,31 @@
+
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environnements virtuels
+venv/
+env/
+ENV/
+
+# Sorties et checkpoints
+app/batch_output/
+app/checkpoint/
+app/serving_view.json
+
+# Volumes Docker
+volumes/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
