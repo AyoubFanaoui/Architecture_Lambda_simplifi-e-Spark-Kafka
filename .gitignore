@@ -1,3 +1,5 @@
+# Exclure le guide
+.gui/
 
 # Fichiers Python
 __pycache__/
